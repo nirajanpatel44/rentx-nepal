@@ -12,15 +12,18 @@
 
 <body>
 
-    <header>
+    <header >
         <x-navbar/>
     </header>
 
     <main>
-       
+
+
 
         {{$slot}}
-        {{-- <x-index/> --}}
+  
+
+
 
     </main>
 

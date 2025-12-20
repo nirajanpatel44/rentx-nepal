@@ -17,3 +17,7 @@ Route::get("/contact", function () {
 route::get("/service", function() {
     return view("Services");
 });
+
+route::get("/login", function() {
+    return view("Login");
+});

@@ -1,3 +1,3 @@
 <x-layout>
-    <h1>This is Index page</h1>
+    <h1>This is Contact page</h1>
 </x-layout>

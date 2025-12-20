@@ -42,3 +42,12 @@ class UserFactory extends Factory
         ]);
     }
 }
+// <?php
+// $servername = "localhost"
+// $username = "root"
+// $password = ""
+// $dbname = "rentx_nepal"
+// $conn = new mysqli($servername, $username, $password, $dbname)
+
+// ?>
+
